@@ -32,13 +32,13 @@
     var same = Object.keys(S.socials || {}).map(function (k) { return S.socials[k]; }).filter(Boolean);
     var org = { "@context": "https://schema.org", "@type": "Organization", "@id": "https://havocglobal.com/#organization",
       name: "Havoc Global", url: "https://havocglobal.com", logo: "https://havocglobal.com/assets/havoc-global-monogram.svg",
-      description: "Havoc Global is a lifestyle: an experience lived through its brands. A London fashion house, home of Defiant Attitude, A.C.H Kidz and Hevicon.",
-      email: (S.emails || {}).general, founder: { "@type": "Person", name: "Oliver Hevicon", jobTitle: "Founder" },
+      description: "Havoc Global is a British fashion house shaped by London and Manchester. Home of Defiant Attitude, A.C.H Kidz and Hevicon London.",
+      email: (S.emails || {}).general, 
       address: { "@type": "PostalAddress", addressLocality: "London", addressCountry: "GB" },
       brand: [
         { "@type": "Brand", name: "Defiant Attitude", url: ((S.brands || {}).defiant || {}).website, description: "Clothing for men and women, designed in London." },
         { "@type": "Brand", name: "A.C.H Kidz", url: ((S.brands || {}).ach || {}).website, description: "Playful everyday clothing for children aged 5 to 12." },
-        { "@type": "Brand", name: "Hevicon", url: ((S.brands || {}).hevicon || {}).website, description: "Everyday wardrobe designed in London. Coming soon." }
+        { "@type": "Brand", name: "Hevicon London", url: ((S.brands || {}).hevicon || {}).website, description: "Everyday wardrobe designed in London. Coming soon." }
       ], sameAs: same };
     var s = el("script", { type: "application/ld+json" }); s.textContent = JSON.stringify(org); document.head.appendChild(s);
   } catch (e) {}
