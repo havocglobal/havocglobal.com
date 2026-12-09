@@ -1,11 +1,11 @@
 # Havoc Global
 
-> Havoc Global is a British fashion company from London and Manchester. It owns three clothing brands: Defiant Attitude, A.C.H Kidz and Hevicon London.
+> Havoc Global is a British fashion company from London and Manchester. It owns three clothing brands: Defiant Attitude, A.C.H Kidz and Hevicon | London.
 
 ## Brands
 - Defiant Attitude: clothing for men and women, designed in London. Coming soon. https://defiantattitude.com
 - A.C.H Kidz: childrenswear for ages 5 to 12. Coming soon. https://achkidz.com
-- Hevicon London: everyday wardrobe. Coming soon. https://hevicon.co.uk
+- Hevicon | London: everyday wardrobe. Coming soon. https://hevicon.co.uk
 
 ## Pages
 - Home: https://havocglobal.com/
