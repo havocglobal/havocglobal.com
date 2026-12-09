@@ -32,7 +32,7 @@
     var same = Object.keys(S.socials || {}).map(function (k) { return S.socials[k]; }).filter(Boolean);
     var org = { "@context": "https://schema.org", "@type": "Organization", "@id": "https://havocglobal.com/#organization",
       name: "Havoc Global", url: "https://havocglobal.com", logo: "https://havocglobal.com/assets/havoc-global-monogram.svg",
-      description: "Havoc Global is a British fashion house shaped by London and Manchester. Home of Defiant Attitude, A.C.H Kidz and Hevicon London.",
+      description: "Havoc Global is a British fashion company from London and Manchester. It owns three clothing brands: Defiant Attitude, A.C.H Kidz and Hevicon London.",
       email: (S.emails || {}).general, 
       address: { "@type": "PostalAddress", addressLocality: "London", addressCountry: "GB" },
       brand: [
