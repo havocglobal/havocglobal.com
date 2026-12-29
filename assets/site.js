@@ -65,3 +65,16 @@
   document.querySelectorAll("img[data-logo]").forEach(function (i) { var src = (window.LOGOS || {})[i.getAttribute("data-logo")]; if (src) i.src = src; });
   var y = document.querySelectorAll("[data-year]"); y.forEach(function (e) { e.textContent = new Date().getFullYear(); });
 })();
+
+/* HG-REFRESH: header state on scroll, gentle reveal */
+(function () {
+  var h = document.querySelector("header.site");
+  function onScroll() { if (h) h.classList.toggle("scrolled", window.scrollY > 40); }
+  onScroll(); window.addEventListener("scroll", onScroll, { passive: true });
+  var els = document.querySelectorAll(".reveal");
+  if (!("IntersectionObserver" in window)) { els.forEach(function (e) { e.classList.add("in"); }); return; }
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); } });
+  }, { rootMargin: "0px 0px -8% 0px", threshold: 0.05 });
+  els.forEach(function (e) { io.observe(e); });
+})();
