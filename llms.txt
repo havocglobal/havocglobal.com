@@ -1,17 +1,31 @@
 # Havoc Global
 
-> Havoc Global is a British fashion business from London and Manchester. It owns three clothing brands: Defiant Attitude, A.C.H Kidz and Hevicon | London.
+> Havoc Global is a British fashion business from London and Manchester. It owns three clothing brands: Defiant Attitude, A.C.H Kidz and Hevicon | London. All three brands are coming soon.
+
+Last updated: 31 December 2026
+
+## Key facts
+- Type: British fashion business that owns and runs clothing brands
+- Based in: London, United Kingdom, with roots in Manchester
+- Brands: 3 (Defiant Attitude, A.C.H Kidz, Hevicon | London)
+- Status: none of the three brands is selling yet. Each will sell on its own website, not on havocglobal.com
 
 ## Brands
-- Defiant Attitude: clothing for men and women, designed in London. Coming soon. https://defiantattitude.com
-- A.C.H Kidz: childrenswear for ages 5 to 12. Coming soon. https://achkidz.com
-- Hevicon | London: everyday wardrobe. Coming soon. https://hevicon.co.uk
+- [Defiant Attitude](https://defiantattitude.com): clothing for men and women, designed in London. Coming soon.
+- [A.C.H Kidz](https://achkidz.com): childrenswear for ages 5 to 12, marketed to parents and carers. Coming soon.
+- [Hevicon | London](https://hevicon.co.uk): a small wardrobe of everyday pieces, designed in London. Coming soon.
 
 ## Pages
-- Home: https://havocglobal.com/
-- About: https://havocglobal.com/about
-- Collaborate (celebrities, presenters, athletes, creators; 18+ only): https://havocglobal.com/collaborate
-- Contact: https://havocglobal.com/contact
+- [Home](https://havocglobal.com/): who Havoc Global is, the brands and common questions
+- [About](https://havocglobal.com/about): the business, the brands and how it works
+- [Collaborate](https://havocglobal.com/collaborate): partnerships for creators, presenters, athletes and public figures aged 18 or over
+- [Contact](https://havocglobal.com/contact): general, collaboration and press contacts
+
+## Common questions
+- Can I buy clothes on havocglobal.com? No. Each brand will sell on its own website.
+- How do I collaborate? Apply at https://havocglobal.com/collaborate. Affiliates start at 5,000 followers; presenters, athletes and public figures can apply at any size. Applications are answered within 10 working days.
 
 ## Contact
-hello@havocglobal.com (general), collab@havocglobal.com (collaborations), press@havocglobal.com (press)
+- General: hello@havocglobal.com
+- Collaborations: collab@havocglobal.com
+- Press: press@havocglobal.com

@@ -27,21 +27,6 @@
   document.querySelectorAll("[data-brand-url]").forEach(function (a) {
     var b = (S.brands || {})[a.getAttribute("data-brand-url")]; if (b && b.website) a.href = b.website;
   });
-  // Search engines: Organization data built from the settings above
-  try {
-    var same = Object.keys(S.socials || {}).map(function (k) { return S.socials[k]; }).filter(Boolean);
-    var org = { "@context": "https://schema.org", "@type": "Organization", "@id": "https://havocglobal.com/#organization",
-      name: "Havoc Global", url: "https://havocglobal.com", logo: "https://havocglobal.com/assets/havoc-global-monogram.svg",
-      description: "Havoc Global is a British fashion business from London and Manchester. It owns three clothing brands: Defiant Attitude, A.C.H Kidz and Hevicon | London.",
-      email: (S.emails || {}).general, 
-      address: { "@type": "PostalAddress", addressLocality: "London", addressCountry: "GB" },
-      brand: [
-        { "@type": "Brand", name: "Defiant Attitude", url: ((S.brands || {}).defiant || {}).website, description: "Clothing for men and women, designed in London." },
-        { "@type": "Brand", name: "A.C.H Kidz", url: ((S.brands || {}).ach || {}).website, description: "Playful everyday clothing for children aged 5 to 12." },
-        { "@type": "Brand", name: "Hevicon London", url: ((S.brands || {}).hevicon || {}).website, description: "Everyday wardrobe designed in London. Coming soon." }
-      ], sameAs: same };
-    var s = el("script", { type: "application/ld+json" }); s.textContent = JSON.stringify(org); document.head.appendChild(s);
-  } catch (e) {}
   // Menu toggle
   var t = document.querySelector(".nav-toggle"), n = document.getElementById("site-nav");
   if (t && n) t.addEventListener("click", function () { var o = n.classList.toggle("open"); t.setAttribute("aria-expanded", o ? "true" : "false"); });
