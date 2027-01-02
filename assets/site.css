@@ -226,3 +226,9 @@ footer.site ul.links li{margin:0 0 4px}footer.site ul.links a{display:inline-blo
 form .row{column-gap:20px;row-gap:0}
 .contact-list p a{font:inherit;color:var(--ink)}
 footer.site ul.links li{padding:0;line-height:1.7}footer.site ul.links li:not(:has(a)){padding:4px 0}
+
+/* Apparel line under the name */
+header.site .wrap>a,footer.site .f-about>a{text-decoration:none}
+.apparel{display:block;font:600 10px/1 var(--sans);letter-spacing:.46em;text-transform:uppercase;color:var(--ink);margin-top:8px;transition:color .35s}
+body.home header.site:not(.scrolled) .apparel,footer.site .apparel{color:#fff}
+.hero-full h1 .sub{display:block;font:500 clamp(1.15rem,2.7vw,2.2rem)/1 var(--sans);letter-spacing:.42em;text-transform:uppercase;color:#fff;margin:clamp(16px,2.2vw,28px) 0 0 .15em}
